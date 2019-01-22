@@ -455,6 +455,19 @@ Le SSR va aussi souvent diminuer la performance de l'application parce qu'elle e
 
 ## Conclusion
 
+Ce projet m'a permis de me rendre compte de la connaissance nécessaire du milieu technologique dans lequel nous évoluons. 
+
+Dans la conception d'un projet, il faudra faire des choix en fonction de nos connaissances actuelles. 
+Plus nous connaissons d'option, plus le choix à des chances d’être pertinent.
+
+Avant d'arriver à cette stack, j'ai du expérimenté beaucoup de framework, de base de donnée et de librairie avant même d'avoir commencer à coder l'application. Chaque test était la possible pièce d'un puzzle qu'il fallait recomposer. 
+
+A titre personnel, ce cette première application créer de bout en bout sans passer par un boilerplate m'a fait apprécier toutes les possibilités que peut offrir les différentes technologies basé sur du javascript. 
+
+Je deviens aujourd'hui convaincu que le javascript est le langage qui m'épanouit et m'épanouira. 
+
+Adieu PHP.   
+
 ## Remerciement 
 
 Aries (Carole, Byron et Florence), Pascal, Sonia, Sébastien, Jérémy
