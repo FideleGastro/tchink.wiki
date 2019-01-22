@@ -45,11 +45,61 @@ En vue de réaliser ce projet, nous serons amenés à réaliser diverses tâches
 ## Présentation du projet
 
 ### Le contexte
+```
+Les origines
+Les origines
+```
+**L'équipe**
 
-Haas & Milan est une entreprise fictive et très active. L'ensemble des collaborateurs de cette entreprise est en constante évolution. Il n'est pas rare que des intervenants viennent pour une journée afin de transmettre des connaissances. Dans ce cadre, il est dur pour certains employés de faire suivre cette information. De plus certains employés de Haas & Milan sont très doués avec les nouvelles technologies alors que pour certains, l'évolution constante et la quantité d'informations les découragent. D'une façon globale, le transfert de connaissances pratiques ne se fait pas ou mal. Les profils techniques de Haas & Milan se retrouvent souvent dans la position où ils doivent ré-expliquer les mêmes informations à différentes personnes. Il peut arriver que certains techniciens prennent le temps de rédiger des articles ou de la documentation en vue de répondre à des questions récurrentes. Néanmoins la rédaction de ces documents est chronophage.
-Haas & Milan est composé de plusieurs équipes et Mr. Marklovitz est le manager de l'une d'entre elles. Il est très fréquent que Mr. Marklovitz soit dérangé pendant la journée. En effet une grande partie de ses employés n'est pas à l'aise avec le monde de l'informatique, étant bloqués, ils viennent très régulièrement un par un le voir pour résoudre leurs problèmes. Une fois l'explication de Mr. Marklovitz comprise, souvent l'employé ayant posé la question, retourne travailler sans communiquer à ses collègues ce qu'il vient d'apprendre et de comprendre.
+![](https://raw.githubusercontent.com/FideleGastro/tchink-loopback/master/client/team.PNG)
 
-Comment grâce à un outil innovant et facile d'utilisation, l'on peut transmettre de l'information ou du contenu rapidement et simplement à l'ensemble d'une équipe ?
+_( Ex Agoralys-Pylotsales )_ **Ambre Palanque** - Développeuse & Intégratrice
+
+_( Agoralys-Pylotsales )_ **Jérome Fabre** - Graphiste & Leader UX/UI
+
+_( Ex Agoralys-Pylotsales )_ **Baptiste Duprat** - Chef de projet & Leader webmarketing  
+
+_( Ex Agoralys-Pylotsales )_ **Raphaël Gomes** - Développeur & Leader technique  
+
+**Les objectifs des rôles attribués**
+
+**Développeuse/Développeur:**
+
+* mettre en place les fonctionnalités demandées
+
+**Intégratrice/Intégrateur:**
+
+* mise en forme des pages, des fonctionnalités, et des comportements attendus par le/la leader technique
+* Intégration du responsive
+* Référente du développement coté navigateur auprès du graphiste 
+ 
+**Graphiste & Leader UX/UI:** 
+
+* Création de la charte graphique
+* Conception de la maquette
+* Conception des logos
+* Conception du prototype
+* Référent des parcours utilisateurs & des personas
+
+**Leader technique:**
+
+* Conception de la plateforme
+* Définition des choix technologiques à utiliser
+* Responsable de la bonne administration de la plateforme
+* Responsable du déploiement & de la maintenance de la plateforme
+
+**Leader webmarketing:**
+
+* Responsable l’attraction, la conversion et la diffusion de la plateforme
+* Référent sur les fonctionnalités SEO auprès des développeuses/développeurs  
+* Responsable des données présente sur la plateforme
+
+**Chef de projet:**
+
+* Définir les objectifs à attendre par la plateforme
+* Définir les cibles à attendre par la plateforme
+* Responsable de la stratégie et mise en place de la monétisation
+* Définir et mesurer les indicateurs clés
 
 ### Objectifs
 
@@ -73,21 +123,26 @@ Comment grâce à un outil innovant et facile d'utilisation, l'on peut transmett
 
 **UX Map Client**
 
-`Pour notre persona du client, nous partons du principe que le client à déjà souscrit à un abonnement et qu'il a enregistré le site sur la page d'accueil de son smartphone. `
+Pour notre persona du client, nous partons du principe que le client à déjà souscrit à un abonnement et qu'il a enregistré le site sur la page d'accueil de son smartphone. `
 
 ![](https://raw.githubusercontent.com/FideleGastro/tchink-loopback/master/client/uxmap-user.PNG)
 
 **UX Map Responsable bar**
 
-`Pour notre persona du responsable de bar, nous partons du principe que le responsable d'un bar à déjà souscrit à un partenariat auprès du service commercial et qu'il a enregistré le site sur la page d'accueil de son smartphone. `
+```
+Pour notre persona du responsable de bar, nous partons du principe que le responsable d'un bar à déjà souscrit à un partenariat auprès du service commercial et qu'il a enregistré le site sur la page d'accueil de son smartphone.
+```
 
 ![](https://raw.githubusercontent.com/FideleGastro/tchink-loopback/master/client/uxmap-store.PNG)
 
 **Observation**
 
+```
 L'objectif principal de satisfaire notre persona primaire. 
 Pour ce parcours utilisateur, il est important que notre persona ai le moins d'actions à effectuer pour effectuer ce parcours utilisateur. 
+```
 
+```
 Certaines idées de fonctionnalités apparaissent comme intéressante.
 
 _Sauvegarder la dernière utilisation du filtre dans la liste des bars._
@@ -100,6 +155,7 @@ _Sauvegarder la dernière page utilisée si l'utilisateur ferme le navigateur_
 > Permet de revenir rapidement à un bar sélectionné dans le cas d'une utilisation d'autre application comme google map ou si la batterie du téléphone est faible ( étape 3 )
 
 Pour notre persona secondaire, l'ergonomie de l’administration de son compte, de son bar, et de ses offres doivent être peut-être afficher différemment sur tablette et navigateur.
+```
 
 ### Mockups
 
@@ -129,10 +185,12 @@ _Comme pour Doctrine2, son CLI permet aussi de générer des modèles d'objet qu
 
 **Pourquoi ce choix ?**
 
+```
 Notre modèle montre clairement qu'une base de donnée relationnelle serait à privilégier. 
 
 Cependant l'utilisation du framework loopback permet de générer l’équivalent des relations usuelles via son ORM.
-Nous pouvons donc nous permettre d'avoir une application fonctionnelle avec du NoSQL qui respecte pleinement la structure de notre base de données préalablement établi. 
+Nous pouvons donc nous permettre d'avoir une application fonctionnelle avec du NoSQL qui respecte pleinement la structure de notre base de données préalablement établi.
+```
 
 MongoDB apporte : 
 
@@ -153,7 +211,7 @@ Loopback apporte :
 
 > Notre application est composée de 2 blocs applicatifs qui vont communiquer entre eux. Ici nous ne traiteront que du bloc applicatifs servant à faire l'intermédiaire entre notre application traitant la base de donnée et le navigateur.  
 
-**Back-end**
+**Spécifique Back-end**
 
 ![](http://www.hixle.co/wp-content/uploads/ExpressJS.jpg)
 
@@ -162,14 +220,79 @@ _Le Node est un langage bas-niveau, et la mise en place d’application web peut
 Next est un micro framework pour créer des applications web.
 En un minimum de temps et de configuration, on peut créer un site disposant d’un rendu serveur (server-side rendering aka. SSR), multi-pages, à l’écoute de ses utilisateurs et qui réagit en conséquence. Pour cela, il se repose entre autres sur une pré-configuration de NodeJS, React, Babel et Webpack.
 
-**Front-end**
+**Spécifique Front-end**
+
+![](https://cdn-images-1.medium.com/max/2000/1*kt9otqHk14BZIMNruiG0BA.png)
+
+_React (appelé aussi React.js ou React JS en langage courant) est un moteur de rendu JavaScript qui se démarque de ses concurrents par une architecture qui se veut efficace et performante. Il a été initialement créé chez Facebook qui l'a utilisé pour développer le fil d'actualité de son réseau social._
+_React peut être qualifié de moteur de rendu Web. Il s'agit d'une librairie JavaScript et non d'un framework._
+_En termes de performance, React optimise les opérations sur le DOM en utilisant un DOM virtuel. Concrètement, ce dispositif compare le DOM existant à celui dont l'affichage est demandé (retourné par la méthode .render()), puis via un mécanisme de réconciliation ne modifie que la partie du DOM virtuel qui nécessite de l'être. Au final, seuls les éléments impactés par un changement au sein de la page web sont mis à jour_
+
+![](https://able-bio.s3.amazonaws.com/media/articles/headers/able_styled_components_header.png)
+
+_Styled Components vous permet d'utiliser la syntaxe CSS vanilla à l'intérieur de vos composants. Styled Components est une variante de "CSS-in-JS" - qui résout de nombreux problèmes avec les CSS traditionnels._
+
+_L'un des problèmes les plus importants qu'ils résolvent est celui des collisions de noms de sélecteurs. Avec le CSS traditionnel, vous devez faire attention à ne pas écraser les sélecteurs CSS utilisés ailleurs dans un site car tous les sélecteurs CSS vivent dans le même espace de noms global. Cette restriction malheureuse peut conduire à des schémas de nommage des sélecteurs élaborés (et souvent déroutants)._
 
 
+* Une communauté nombreuse et prospère
+
+Être à la pointe d'une nouvelle technologie est intrinsèquement risqué, mais nous avons été vraiment encouragés par la communauté entourant Styled Components.
+
+* Syntaxe littérale du modèle
+
+L'utilisation de littérales de modèles pour écrire la syntaxe CSS dans nos composants est un énorme coup de pouce à la productivité. Je pourrais probablement m'habituer à écrire { fontSize : "24px". }, mais avoir une syntaxe familière est vraiment une grande caractéristique.
+
+* Ciblage précis
+
+L'un des problèmes du CSS vanilla de react, c'est le ciblage d'un élément. Avec Styled Components, nous avons la possibilité d'ordonner la priorité du ciblage d'un élément. 
+Plus de `!important`, remplacé par `&& { YOURCSS }`. 
+Le nombre `&` augmente la priorité des éléments CSS qu'il encapsule. 
+
+![](https://cdn-images-1.medium.com/max/2000/1*FDNeKIUeUnf0XdqHmi7nsw.png)
+
+_Le material design un nouveau type de web-design inventé par Google qui vise à être accessible à tous, intuitif, interactif et efficace quel que soit le support._
+
+_Pour cela, le material design fixe différentes ligne directrices à respecter : ainsi, le choix des couleurs ou des polices d’écriture est particulièrement important (notamment pour des question de lisibilité), de même que la gestion de l’espace ou encore l’utilisation du mouvement._
+
+_Après avoir fait ses premières armes sur Android et sur les propres sites de Google, le material design séduit de plus en plus de développeurs et de web-designers. Cela tombe bien, de nombreuses ressources sont aujourd’hui disponibles pour les aider à construire un magnifique site web respectant les règles du material design. Codeur.com vous propose une sélection des meilleures d’entre elles._
+
+![](https://mcro.tech/static/atomic-design-banner-min-1c5b9be23630cd3965fd2032d83aa5a2-32df7.jpg)
+
+![](https://cdn-images-1.medium.com/max/800/1*sDxSLgzDI6IqrphNvGeUcg.png)
+
+L’Atomic design est une nouvelle approche du design modulaire conçue par Brad Frost afin de créer des Design Systems à partir de composants plus simples : atom, molécules, organismes, template et pages
+
+ L’idée principale est d’organiser chacun des éléments de l’interface pour concevoir des interfaces belles et fonctionnelles dans tous les environnements. Autrefois, il était possible de faire une analogie entre le web et les livres. La comparaison a perdu son sens avec la multitude de tailles d’écrans.
+
+* Les atomes d’interface ou éléments de base, par exemple, sur une page web : les balises html, animations, etc. Ces atomes font ressortir l’identité de l’entreprise.
+
+* Les molécules correspondent à des groupes d’atomes formant une unité, ce sera le formulaire de recherche comprenant label, champ texte et bouton.
+
+* Les organismes désignent les éléments d’interface complexe et résultent surtout de groupes de molécules et/ou d’atomes. Concrètement, il pourra s’agir d’une liste de produits.
+
+* Les templates montrent la structure générale du contenu, son squelette, la page finale sans les textes, images, etc.
+
+* Les pages contiennent le contenu réel et abouti, c’est la « chair » placée sur le squelette.
+
+**L'application**
+
+![](https://cdn-images-1.medium.com/max/1200/1*WhjZoHI8UoeYlVt0g9B-7Q.png)
+
+_La plupart des applications front utilisant React sur lesquelles j’ai pu travailler sont des applications destinées à être rendues par le navigateur (Client Side Rendering)._
+
+_Cependant, en fonction des outils que vous utilisez, il se peut que celles-ci ne soient pas visibles par les moteurs de recherche et empêchent donc une bonne indexation de vos contenus (SEO)._
+
+_Afin de palier à ce problème, des frameworks ont vu le jour afin de permettre de rendre des applications React côté serveur (server-side)._
+
+Avec express sans configuration de Webpack nous disposons en effet d’une application React rendue côté client et faut tendre vers un rendu côté serveur. Grace au framework NextJS, nous avons la possibilité de configurer un SSR ( Server Side Rendering) sans avoir à trop configurer Webpack et Babel.
+
+Le SSR va aussi souvent diminuer la performance de l'application parce qu'elle est entièrement chargée est envoyée depuis le serveur dès la première requête. Pour l'applications  cependant, la mise en place et de développement peut être un risque parce que SSR nécessite une configuration qui peut devenir un peu compliquée et cela crée une plus grande charge sur le serveur. En fin de compte, l'utilisation du rendu côté serveur pour notre application est vraiment un compromis judicieux pour notre cas d'utilisation.
 
 ## Méthode de gestion de projet
 
-### Méthode
-
 ### Outils
+
+### Hébergement
 
 ## Conclusion
