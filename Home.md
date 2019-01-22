@@ -60,8 +60,7 @@ l'ambiance présente dans le bar.
 De ce constat, le responsable webmarkting de la boite à une idée: "Je vais tout les jours sur tinder 
 pour trouver l'amour.
 Pourquoi ne pas faire une application qui nous trouve des soirées à toulouse ? 
-Je suis sur qu'on arriverait plus facilement à remplir le Duplex qu'avec des campagnes facebook et google" 
-
+Je suis sur qu'on arriverait plus facilement à remplir le Duplex qu'avec des campagnes facebook et google"
 ```
 
 De cette idée, naît la réflexion de cette application.   
@@ -148,6 +147,20 @@ L'administrateur, n'est pas forcement le responsable physique du bar.
 Cette administration doit être pensé pour qu'il ai le moins de contraintes possibles dans son utilisation quelque soit le support utilisé. 
 
 ### Description de l'existant
+
+![](https://www.jeux-alcool.com/wp-content/uploads/2018/05/DeRsIlZXUAAlmYg.jpg-large.jpeg)
+
+Happeero, c’est d’abord un nouveau moyen, simple de planifier les soirées. À Paris comme à Lyon, c’est le guide collaboratif qui te propose les soirées et festivals qui te conviendront le mieux, en fonction de tes goûts et des précédentes soirées auxquelles tu as participé. Le gros plus, c’est que tu peux aussi discuter avec les autres participants à l’événement.
+
+les plus: 
+* beaucoup de type d'offre
+* aussi orienté vers l’événementiel
+* beaucoup de fonctionnalité pertinente 
+
+les moins: 
+* design améliorable. On voit très bien que la performance est grandement privilégiée à l’esthétique
+* des fonctionnalités par toujours intuitive, on cherche un peu parfois
+
 
 ## Analyse des besoins
 
@@ -290,11 +303,25 @@ _Sauvegarder la dernière page utilisée si l'utilisateur ferme le navigateur_
 Pour notre persona secondaire, l'ergonomie de l’administration de son compte, de son bar, et de ses offres doivent être peut-être afficher différemment sur tablette et navigateur.
 ```
 
-### Prototype
+### Zoning
 
+> Ensemble avec le graphiste, nous décidons de partir sur des assets de material ui pour créer les premières pages de notre parcours utilisateur afin de développer de premier prototype de notre application.
+
+![](https://raw.githubusercontent.com/FideleGastro/tchink-loopback/master/client/pageaccueil.PNG)
+![](https://raw.githubusercontent.com/FideleGastro/tchink-loopback/master/client/fiche%20%20bar.PNG)
+![](https://raw.githubusercontent.com/FideleGastro/tchink-loopback/master/client/pagefiltre.PNG)
+![](https://raw.githubusercontent.com/FideleGastro/tchink-loopback/master/client/fiche%20%20bar.PNG)
+![](https://raw.githubusercontent.com/FideleGastro/tchink-loopback/master/client/pageprofil.PNG)
 
 ### Maquette
 
+> Nous réalisons la maquette de quelques pages qui ont été formellement valider à l'unanimité par toute l'équipe. Les autres sont en cours de réflexions.
+
+![](https://raw.githubusercontent.com/FideleGastro/tchink-loopback/master/client/newaccueil.PNG)
+
+![](https://raw.githubusercontent.com/FideleGastro/tchink-loopback/master/client/new%20connection.PNG)
+
+![](https://raw.githubusercontent.com/FideleGastro/tchink-loopback/master/client/newbar.PNG)
 
 ### Structure la base de données
 
@@ -426,8 +453,18 @@ Avec express sans configuration de Webpack nous disposons en effet d’une appli
 
 Le SSR va aussi souvent diminuer la performance de l'application parce qu'elle est entièrement chargée est envoyée depuis le serveur dès la première requête. Pour l'applications  cependant, la mise en place et de développement peut être un risque parce que SSR nécessite une configuration qui peut devenir un peu compliquée et cela crée une plus grande charge sur le serveur. En fin de compte, l'utilisation du rendu côté serveur pour notre application est vraiment un compromis judicieux pour notre cas d'utilisation.
 
-## Méthode de gestion de projet
-
-### Outils
-
 ## Conclusion
+
+## Remerciement 
+
+Aries (Carole, Byron et Florence), Pascal, Sonia, Sébastien, Jérémy
+
+Agoralys (Fabrice, Pierre, Peter, Myriam, et Jérome)
+
+Altran - engieCraft (Wawa, Camille, Ghezlaine, Loic, Alexandre, Zimone, Christophe, Pascal, Rémy, Karima, Sandra et Henry) 
+
+Team Conceptorz (Elo, Aline, Youness, Clément, Jordan et Loïc)
+
+Spécial remerciement à celui qui m'a initié au monde du javascript: Mathieu
+
+
