@@ -101,13 +101,81 @@ _( Ex Agoralys-Pylotsales )_ **Raphaël Gomes** - Développeur & Leader techniqu
 * Responsable de la stratégie et mise en place de la monétisation
 * Définir et mesurer les indicateurs clés
 
+
 ### Objectifs
+
+Pour commencer, nous allons identifiez et analysez les objectifs qui nous poussent à envisager la mise en oeuvre de ce projet web. 
+
+C'est le chef de projet qui défini ce qu'il considère comme important.
+
+**Mise en relation des bars avec des personnes**
+
+Le but principal est de mettre en relation et de fidéliser des personnes auprès des bars.
+
+**Facilité d’accès**
+
+Il faut rendre la plateforme la plus accessible possible.
+Pour cela, nous devons faire en sorte que celle-ci soit présente sur le plus de support web existant.
+
+**Référencement**
+
+Chaque page de l'application ( hors page d'administration ) doit être référencé
+Au delà de la visibilité de la plateforme, il est important que les pages décrivants les bars soient le plus visible possible sur les moteurs de recherche.
+
+Le fait que les bars puissent avoir une visibilité sur les moteurs de recherche sans avoir de site web est très importante pour l'aspect marketing.
+
+**Automatisation**
+
+Il faut que les administrateurs de bar aient le moins d'actions possibles à effectuer sur la plateforme. 
+L'administrateur, n'est pas forcement le responsable physique du bar. 
+Cette administration doit être pensé pour qu'il ai le moins de contraintes possibles dans son utilisation quelque soit le support utilisé. 
 
 ### Description de l'existant
 
 ## Analyse des besoins
 
 ### Description fonctionnelle des besoins
+
+**L'authentification**
+
+l’authentification auprès de la plateforme devra se faire via une adresse mail vérifié et d'un mot de passe. 
+Il faudra offrir la possibilité de mettre en place un service de mot de passe oublié
+
+**Gestion du compte**
+
+Chaque compte se verra attribué un rôle. 
+Il aura la possibilité de modifier ses données personnelles et les données des fonctionnalités qui lui sont autorisées à utiliser. 
+
+Utilisateur ( par défaut ) : 
+* gestion de son profil
+* souscription à un abonnement
+ 
+Client: 
+* gestion de son profil
+* gestion de son abonnement
+
+Bar: 
+* gestion de son profil
+* gestion de son bar
+* gestion de son offre associé à son/ses bar(s)
+
+**Offre**
+
+Une offre est émise par un bar et est visible à tout les utilisateurs de la plateforme. 
+
+L'offre comprend: 
+* une boisson gratuite offerte par le bar
+* des conditions pour cette offre
+* une durée dans le temps 
+
+**Abonnement**
+
+Un utilisateur doit avoir la possibilité de souscrire à un abonnement et ainsi ayant lui attribuant un rôle de client.
+Cet abonnement lui permettra de faire valider l'offre proposé par un bar.    
+
+**Valider les offres des bars**
+
+Un bar devra pouvoir faire valider à un client le fait que celui-ci lui a bien offert le verre gratuit prévu dans l'abonnement
 
 ### Description non fonctionnelle des besoins
 
