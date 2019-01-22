@@ -45,11 +45,28 @@ En vue de réaliser ce projet, nous serons amenés à réaliser diverses tâches
 ## Présentation du projet
 
 ### Le contexte
+
+![](https://scontent-cdg2-1.xx.fbcdn.net/v/t1.0-9/46494402_10156717691722970_7438325294391361536_o.jpg?_nc_cat=103&_nc_ht=scontent-cdg2-1.xx&oh=73f87432310bb045e2a01fdec08823ec&oe=5CC2E86A)
+
 ```
-Les origines
-Les origines
+Le duplex est le lieu de rassemblement des gens travaillant dans l'agence web ou je travaillais précédemment. 
+On s'y retrouve souvent après le travail.  
+Suite aux travaux sur l'avenue Jean Jaures, le patron nous explique que la fréquentation de son bar est 
+fortement impactée. 
+Il doit multiplier les événements spéciaux et beaucoup communiquer son facebook pour palier à ce problème. 
+La question n'est pas financière, car il perçoit un dédommagement sur son chiffre d'affaire, mais part 
+l'ambiance présente dans le bar.
+
+De ce constat, le responsable webmarkting de la boite à une idée: "Je vais tout les jours sur tinder 
+pour trouver l'amour.
+Pourquoi ne pas faire une application qui nous trouve des soirées à toulouse ? 
+Je suis sur qu'on arriverait plus facilement à remplir le Duplex qu'avec des campagnes facebook et google" 
+
 ```
-**L'équipe**
+
+De cette idée, naît la réflexion de cette application.   
+
+**Présentation de l'équipe**
 
 ![](https://raw.githubusercontent.com/FideleGastro/tchink-loopback/master/client/team.PNG)
 
@@ -179,11 +196,59 @@ Un bar devra pouvoir faire valider à un client le fait que celui-ci lui a bien 
 
 ### Description non fonctionnelle des besoins
 
+> Les spécifications non fonctionnelles sont toutes des spécifications qui n'expriment pas une fonction du logiciel. 
+> Elles caractérisent le système et sont des besoins en matière de performances, matériels, contraintes d'implémentation, systèmes d'exploitation.
+
+L'application web
+
+L'application devra être utilisable surtout support utilisant un navigateur web. 
+
+Celle-ci comprend tablette, mobile, et ordinateur.
+
+Pour les navigateurs, seuls les dernières versions de firefox et google chrome devront être prise en compte. 
+Pour les tablettes et mobiles, les cibles sont le navigateur par défaut présent sous Android: google chrome.  
+
+Dans la partie mobile, seulement le réseau 3G ou plus sont à prendre en compte. 
+Il faudra donc s'assurer que l'application est utilisable sur un réseau lent et soumis à des coupures internet
+
 ### Solutions techniques
 
-## Conception
+> Dans cette expression des besoins, nous allons aborder les premiers choix technologiques fait pour répondre aux besoins précédemment exprimé
 
-### Persona
+**Le choix de la progressive web app**
+
+Les progressive web apps utilisent les dernières technologies pour combiner les meilleures applications Web et mobiles. Pensez-y comme un site Web construit à l'aide de technologies Web, mais qui agit et se sent comme une application. Les avancées récentes du navigateur et de la disponibilité des employés de service et des API Cache et Push ont permis aux développeurs Web de permettre aux utilisateurs d'installer des applications Web sur leur écran d'accueil, de recevoir des notifications push et même de travailler en mode hors connexion. 
+
+Cela répond aux besoins suivants:
+
+* mode hors ligne 
+* interaction avec le support du navigateur
+* gain de temps et d’argent pour de développement de l'application 
+* algorithme développé par Google la valorise les progressive web app. 
+* L’utilisateur peut enregistrer la progressive web app dans ses favoris. Une icône apparaît alors sur son écran d’accueil
+
+**Le choix du FullStack javascript**
+
+Avoir l'ensemble de votre base de code en JavaScript a de grands avantages. Vous pouvez réutiliser beaucoup de code. Vous pouvez utiliser la même pile sur tous vos projets, le même gestionnaire de paquets, le même linter, le même lanceur de tâches, le même module bundler, l'IDE, les mêmes bibliothèques, et tous les autres outils et services auxquels vous pouvez penser.
+
+Cela répond aux besoins suivants:
+
+* de nombreuses librairies permettant d'utiliser les dernières possibilités des navigateurs 
+* un meilleur accès aux services d'hébergement cloud et serveless hautement scalable
+* un seul langage pour tout les compartiments de l'application 
+
+**Le choix de l'utilisation d'une API REST**
+
+Tout d'abord de comprendre ce que dans une API et REST.
+
+API signifie Application Programming Interface.
+L'API n'est rien d'autre que l'ensemble des règles ou accords utilisés pour accéder aux fonctionnalités fournies par un système.
+
+REST est l'abréviation de Representational State Transfer qui est une utilisation d'un ensemble de règle pour une application web spécifiquement.
+
+Une API REST vous permet d'interagir selon un standard prédéfini avec tout ce qui peut envoyer une requête HTTP.
+
+## Conception
 
 ### UXmap
 
@@ -225,7 +290,11 @@ _Sauvegarder la dernière page utilisée si l'utilisateur ferme le navigateur_
 Pour notre persona secondaire, l'ergonomie de l’administration de son compte, de son bar, et de ses offres doivent être peut-être afficher différemment sur tablette et navigateur.
 ```
 
-### Mockups
+### Prototype
+
+
+### Maquette
+
 
 ### Structure la base de données
 
@@ -360,7 +429,5 @@ Le SSR va aussi souvent diminuer la performance de l'application parce qu'elle e
 ## Méthode de gestion de projet
 
 ### Outils
-
-### Hébergement
 
 ## Conclusion
